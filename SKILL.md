@@ -1,5 +1,5 @@
 ---
-name: Dizo Pulse Ultimate Skill
+name: dizo-pulse-ultimate-skill
 description: Premium UI, UX, React, Supabase, GSAP, Framer Motion, Three.js and Performance Skill for Lovable.
 ---
 
