@@ -1,4 +1,7 @@
-# Dizo Pulse Ultimate Skill
+---
+name: Dizo Pulse Ultimate Skill
+description: Premium UI, UX, React, Supabase, GSAP, Framer Motion, Three.js and Performance Skill for Lovable.
+---
 
 This skill defines standards for premium agency websites.
 
